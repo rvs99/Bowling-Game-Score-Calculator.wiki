@@ -1,0 +1,12 @@
+Welcome to the Bowling-Game-Score-Calculator wiki!
+
+I encountered this problem statement somewhere online.
+So thought to give it a shot and here it is now.
+
+Link for online score calculator: "http://www.bowlinggenius.com/":http://www.bowlinggenius.com/
+
+If you don't know how bowling is scored follow this link
+"https://slocums.homestead.com/gamescore.html":https://slocums.homestead.com/gamescore.html
+
+Going further I'll improve this implementation of Bowling Score Calculation program
+and also would like you to contribute.
